@@ -1,0 +1,14 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.compile.nullAnalysis.mode": "automatic",
+
+    "java.errors.incompleteClasspath.severity": "ignore",
+    "java.completion.importOrder": [
+        "java",
+        "javax",
+        "com",
+        "org"
+    ],
+    "java.configuration.maven.userSettings": "/path/to/your/settings.xml",
+    "java.jdt.ls.lombokSupport.enabled": true
+}
